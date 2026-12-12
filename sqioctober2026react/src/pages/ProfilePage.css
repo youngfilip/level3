@@ -1,0 +1,125 @@
+.profile-page {
+  min-height: calc(100vh - 86px);
+  display: grid;
+  place-items: start center;
+  padding: 32px 20px;
+  background: #f3f7ff;
+}
+
+.profile-card {
+  width: min(100%, 760px);
+  padding: clamp(24px, 5vw, 40px);
+  border: 1px solid #dbe7fa;
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 20px 45px rgba(37, 99, 235, 0.12);
+}
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.profile-header h1 {
+  color: #102a56;
+  margin-bottom: 6px;
+}
+
+.profile-header p:last-child {
+  color: #64748b;
+}
+
+.profile-avatar {
+  width: 96px;
+  height: 96px;
+  border: 3px solid #2563eb;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile-upload {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 24px 0;
+}
+
+.profile-upload input {
+  display: none;
+}
+
+.profile-upload small {
+  width: 100%;
+  color: #64748b;
+}
+
+.profile-form {
+  display: grid;
+  gap: 18px;
+}
+
+.profile-name-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.profile-form textarea {
+  width: 100%;
+  resize: vertical;
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  font: inherit;
+}
+
+.profile-primary-button,
+.profile-secondary-button {
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 9px;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+}
+
+.profile-primary-button {
+  border: 0;
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.profile-secondary-button {
+  border: 1px solid #2563eb;
+  background: #ffffff;
+  color: #1d4ed8;
+}
+
+.profile-primary-button:disabled,
+.profile-secondary-button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.profile-status {
+  color: #64748b;
+}
+
+@media (max-width: 560px) {
+  .profile-header {
+    align-items: flex-start;
+  }
+
+  .profile-avatar {
+    width: 72px;
+    height: 72px;
+  }
+
+  .profile-name-fields {
+    grid-template-columns: 1fr;
+  }
+}
