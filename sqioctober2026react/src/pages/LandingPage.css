@@ -256,22 +256,22 @@
 
   .landing-home>header nav {
     flex-wrap: wrap;
-    row-gap: 14px;
-    padding: 14px 16px !important;
+    row-gap: 4px;
+    padding: 0 12px !important;
   }
 
   .landing-home>header nav>div:first-child {
     width: 100%;
     flex-wrap: wrap;
     justify-content: space-between;
-    gap: 14px !important;
+    gap: 8px !important;
   }
 
   .landing-home>header nav>div:first-child ul {
     flex-wrap: wrap;
     justify-content: flex-end;
-    gap: 10px 14px !important;
-    padding: 4px 0;
+    gap: 4px 12px !important;
+    padding: 0;
   }
 
   .landing-home>header nav>div:last-child {

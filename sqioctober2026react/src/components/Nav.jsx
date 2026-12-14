@@ -11,11 +11,11 @@ const Nav = () => {
 
 
 
-    const handleSignup = ()=>{
+    const handleSignup = () => {
         navigate("/signup")
     };
 
-    const handleLogin = ()=>{
+    const handleLogin = () => {
         navigate('/login')
     }
 
@@ -24,80 +24,80 @@ const Nav = () => {
         navigate("/", { replace: true });
     };
 
-  return (
-    <>
-    
-         <header style={style.header}>
-            <nav style={style.nav}>
+    return (
+        <>
 
-                <div style={{display: "flex", gap: '4em'}}>
-                    <Link to={'/'}>
-                        <img src="/bmw-m8-gran-coupe-3840x2160-18374.jpg" alt="logo"  style={{width: "100px"}}/>
-                    </Link>
+            <header style={style.header}>
+                <nav style={style.nav}>
 
-                    <ul style={{display: 'flex', alignItems:"center", gap: '2em', listStyle: "none"}}>
-                        <li>
-                           <Link to={'/product'} style={{textDecoration: "none", color: 'black'}}>Products</Link>
-                        </li>
-                        <li>Create Product</li>
-                        <li>Category</li>
-                        <li>Contact</li>
-                    </ul>
-                </div>
+                    <div style={{ display: "flex", gap: '4em' }}>
+                        <Link to={'/'}>
+                            <img src="/bmw-m8-gran-coupe-3840x2160-18374.jpg" alt="logo" style={{ width: "56px" }} />
+                        </Link>
 
-                <div style={{display: "flex", gap: "1em", alignItems: "center"}}>
-                    {user ? (
-                        <div style={style.userProfile}>
-                            <span>Welcome {user.firstname}</span>
-                            <img
-                                src={user.profile_image || "/default-profile.svg"}
-                                alt={`${user.firstname}'s profile`}
-                                style={style.profileImage}
-                                role="button"
-                                tabIndex={0}
-                                onClick={() => navigate("/profile")}
-                                onKeyDown={(event) => {
-                                    if (event.key === "Enter" || event.key === " ") {
-                                        navigate("/profile");
-                                    }
-                                }}
-                                onError={(event) => {
-                                    event.currentTarget.src = "/default-profile.svg";
-                                }}
-                            />
-                            <AppButton
-                                text="Logout"
-                                bgColor="#dc2626"
-                                useBorder="8px"
-                                textColor="white"
-                                handleClick={handleLogout}
-                            />
-                        </div>
-                    ) : (
-                        <>
-                            <AppButton
-                                text="signup"
-                                bgColor='blue'
-                                useBorder='8px'
-                                textColor='white'
-                                handleClick={handleSignup}
-                            />
+                        <ul style={{ display: 'flex', alignItems: "center", gap: '2em', listStyle: "none" }}>
+                            <li>
+                                <Link to={'/product'} style={{ textDecoration: "none", color: 'black' }}>Products</Link>
+                            </li>
+                            <li>Create Product</li>
+                            <li>Category</li>
+                            <li>Contact</li>
+                        </ul>
+                    </div>
 
-                            <AppButton
-                                text='login'
-                                useBorder="8px"
-                                handleClick={handleLogin}
-                            />
-                        </>
-                    )}
-                </div>
-            </nav>
-        </header>
-    
-    
-    
-    </>
-  )
+                    <div style={{ display: "flex", gap: "1em", alignItems: "center" }}>
+                        {user ? (
+                            <div style={style.userProfile}>
+                                <span>Welcome {user.firstname}</span>
+                                <img
+                                    src={user.profile_image || "/default-profile.svg"}
+                                    alt={`${user.firstname}'s profile`}
+                                    style={style.profileImage}
+                                    role="button"
+                                    tabIndex={0}
+                                    onClick={() => navigate("/profile")}
+                                    onKeyDown={(event) => {
+                                        if (event.key === "Enter" || event.key === " ") {
+                                            navigate("/profile");
+                                        }
+                                    }}
+                                    onError={(event) => {
+                                        event.currentTarget.src = "/default-profile.svg";
+                                    }}
+                                />
+                                <AppButton
+                                    text="Logout"
+                                    bgColor="#dc2626"
+                                    useBorder="8px"
+                                    textColor="white"
+                                    handleClick={handleLogout}
+                                />
+                            </div>
+                        ) : (
+                            <>
+                                <AppButton
+                                    text="signup"
+                                    bgColor='blue'
+                                    useBorder='8px'
+                                    textColor='white'
+                                    handleClick={handleSignup}
+                                />
+
+                                <AppButton
+                                    text='login'
+                                    useBorder="8px"
+                                    handleClick={handleLogin}
+                                />
+                            </>
+                        )}
+                    </div>
+                </nav>
+            </header>
+
+
+
+        </>
+    )
 }
 
 const style = {
@@ -109,7 +109,7 @@ const style = {
         display: "flex",
         justifyContent: "space-around",
         alignItems: "center",
-        padding: "20px"
+        padding: "0 20px"
     },
     userProfile: {
         display: "flex",
