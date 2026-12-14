@@ -2,6 +2,7 @@ import { BrowserRouter as Router, Routes, Route, Navigate, useLocation } from "r
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 
+import Footer from "./components/Footer";
 import LandingPage from "./pages/LandingPage";
 import Products from "./pages/Products";
 import SignupPage from "./pages/SignupPage";
@@ -40,6 +41,7 @@ function App() {
               }
             />
           </Routes>
+          <Footer />
           <ToastContainer
             position="top-right"
             autoClose={4000}

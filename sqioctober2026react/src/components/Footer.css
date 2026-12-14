@@ -1,0 +1,102 @@
+.site-footer {
+  color: #e8edf5;
+  background: #172554;
+}
+
+.site-footer__inner,
+.site-footer__base {
+  width: min(100% - 40px, 1160px);
+  margin: 0 auto;
+}
+
+.site-footer__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 36px;
+  padding: 38px 0 34px;
+}
+
+.site-footer__identity {
+  max-width: 430px;
+}
+
+.site-footer__brand {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: #fff;
+  font-family: "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  font-size: 1.65rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.site-footer__identity p {
+  margin: 0;
+  color: #c1ccdc;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.site-footer__navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 28px;
+}
+
+.site-footer__navigation a {
+  color: #fff;
+  font-size: 0.92rem;
+  font-weight: 650;
+  text-decoration: none;
+  transition: color 150ms ease;
+}
+
+.site-footer__navigation a:hover {
+  color: #f3a18a;
+}
+
+.site-footer a:focus-visible {
+  outline: 2px solid #f3a18a;
+  outline-offset: 4px;
+}
+
+.site-footer__base {
+  display: flex;
+  min-height: 54px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border-top: 1px solid rgb(232 237 245 / 20%);
+  color: #c1ccdc;
+  font-size: 0.78rem;
+}
+
+@media (max-width: 560px) {
+
+  .site-footer__inner,
+  .site-footer__base {
+    width: min(100% - 32px, 440px);
+  }
+
+  .site-footer__inner {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 24px;
+    padding: 30px 0 26px;
+  }
+
+  .site-footer__base {
+    min-height: 58px;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 6px 20px;
+    padding: 12px 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-footer__navigation a {
+    transition: none;
+  }
+}
