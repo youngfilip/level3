@@ -1,7 +1,6 @@
 const multer = require("multer");
 const path = require("path");
-const DataUri = require("datauri/parser");
-
+const DataUri = require("datauri");
 
 
 const storage = multer.memoryStorage();
