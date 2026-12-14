@@ -42,7 +42,7 @@ const updateProfilePicture = async (req, res, next) => {
       throw new AppError("Please upload an image file", 400);
     }
 
-    const imageData = dataUri(file).content;
+    const imageData = dataUri(req).content;
 
     const result = await uploader.upload(imageData, {
       folder: "October/profile_images",
