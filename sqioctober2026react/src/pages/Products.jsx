@@ -1,13 +1,20 @@
-import Nav from "../components/Nav";
-import Fetch from "../hooks/Fetch";
+import React from 'react'
+import Nav from '../components/Nav';
+import Fetch from '../hooks/Fetch';
 
 const Products = () => {
   return (
     <>
-      <Nav />
-      <Fetch />
-    </>
-  );
-};
+    
+    
+        <Nav/>
 
-export default Products;
+
+        <Fetch/>
+    
+    
+    </>
+  )
+}
+
+export default Products

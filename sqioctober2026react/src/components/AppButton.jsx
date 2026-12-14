@@ -1,3 +1,5 @@
+import React from "react";
+
 const AppButton = ({
   text,
   textColor,
@@ -5,7 +7,7 @@ const AppButton = ({
   useBorder,
   handleClick,
   type,
-  disabled,
+  disbaled,
 }) => {
   return (
     <button
@@ -19,7 +21,7 @@ const AppButton = ({
         ...style.button,
       }}
 
-      disabled={disabled}
+      disabled = {disbaled}
     >
       {text ? text : "blue"}
     </button>

@@ -6,7 +6,7 @@ export const AuthProvider = ({ children }) => {
   const apiUrl =
     import.meta.env.VITE_API_URL ||
     import.meta.env.VITE_PORT ||
-    "https://ecommerce-backend-77hx.onrender.com/api/v1";
+    "http://localhost:8080/api/v1";
 
   const [loading, setLoading] = useState(false);
   const [token, setToken] = useState(() => localStorage.getItem("token"));
@@ -160,35 +160,6 @@ export const AuthProvider = ({ children }) => {
     }
   };
 
-  const createProduct = async ({ title, description, price, image }) => {
-    if (!token) return { success: false, message: "Please log in first." };
-
-    try {
-      const formData = new FormData();
-      formData.append("title", title);
-      formData.append("description", description);
-      formData.append("price", price);
-      formData.append("product_image", image);
-
-      const res = await axios.post(`${apiUrl}/products/createproduct`, formData, {
-        headers: { Authorization: "Bearer " + token },
-        timeout: 30000,
-      });
-      const product = res.data?.data?.product;
-      if (!product) {
-        throw new Error("The product response was incomplete.");
-      }
-      return { success: true, product };
-    } catch (error) {
-      const message =
-        error?.response?.data?.message ||
-        (error.code === "ECONNABORTED"
-          ? "Product creation is taking too long. Please try again."
-          : error?.message || "Unable to create product.");
-      return { success: false, message };
-    }
-  };
-
   const logout = () => {
     setToken(null);
     setUser(null);
@@ -206,7 +177,6 @@ export const AuthProvider = ({ children }) => {
     getProfile,
     updateProfile,
     updateProfileImage,
-    createProduct,
     logout,
   };
 

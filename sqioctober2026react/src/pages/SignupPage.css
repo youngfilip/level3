@@ -95,17 +95,6 @@
   background: #fef2f2;
 }
 
-.verification-note {
-  margin-top: 20px;
-  padding: 12px 14px;
-  border: 1px solid #dbeafe;
-  border-radius: 9px;
-  background: #eff6ff;
-  color: #475569;
-  font-size: 0.9rem;
-  line-height: 1.5;
-}
-
 .signup-submit {
   min-height: 50px;
   border: 0;
