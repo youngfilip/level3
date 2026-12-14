@@ -8,6 +8,7 @@ import SignupPage from "./pages/SignupPage";
 import Loginpage from "./pages/Loginpage";
 import VerificationPage from "./pages/VerificationPage";
 import ProfilePage from "./pages/ProfilePage";
+import CreateProductPage from "./pages/CreateProductPage";
 import { AuthProvider } from "./context/AuthContext";
 import { useAuth } from "./context/auth";
 
@@ -26,7 +27,22 @@ function App() {
         <AuthProvider>
           <Routes>
             <Route path="/" element={<LandingPage />} />
-            <Route path="/product" element={<Products />} />
+            <Route
+              path="/product"
+              element={
+                <ProtectedRoute>
+                  <Products />
+                </ProtectedRoute>
+              }
+            />
+            <Route
+              path="/create-product"
+              element={
+                <ProtectedRoute>
+                  <CreateProductPage />
+                </ProtectedRoute>
+              }
+            />
             <Route path="/signup" element={<SignupPage />} />
             <Route path="/login" element={<Loginpage />} />
             <Route path="/verify" element={<VerificationPage />} />

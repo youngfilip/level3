@@ -1,0 +1,49 @@
+.create-product-page {
+  min-height: calc(100vh - 78px);
+}
+
+.create-product-card {
+  width: min(100%, 680px);
+}
+
+.create-product-card textarea {
+  width: 100%;
+  min-height: 120px;
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  color: #0f172a;
+  font: inherit;
+  resize: vertical;
+}
+
+.create-product-card textarea:focus {
+  border-color: #2563eb;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+}
+
+.create-product-card textarea.input-error {
+  border-color: #dc2626;
+}
+
+.create-product-card .product-file-input {
+  min-height: auto;
+  padding: 10px;
+  background: #f8fafc;
+}
+
+.product-image-help {
+  color: #64748b;
+  font-size: 0.82rem;
+}
+
+.product-preview {
+  width: min(100%, 280px);
+  max-height: 220px;
+  justify-self: start;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  background: #f8fafc;
+  object-fit: contain;
+}

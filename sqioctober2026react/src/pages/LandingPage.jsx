@@ -1,49 +1,34 @@
-
-
-import React from 'react'
-import Nav from '../components/Nav';
-import Footer from '../components/Footer';
-
-import AppButton from "../components/AppButton"
+import { Link } from "react-router-dom";
+import Nav from "../components/Nav";
+import Footer from "../components/Footer";
+import "./LandingPage.css";
 
 const LandingPage = () => {
   return (
     <>
-    
-       <Nav/>
-
-
-       <section style={{display: "flex", justifyContent: "space-evenly", alignItems: "center", padding: '20px'}}>
-            <div>
-                <h1 style={{color: 'blue', fontSize: "3em", paddingBottom: '20px'}}>Welcome to Shopify</h1>
-                <p style={{textAlign: 'right', paddingBottom: '20px'}}>Where products are affordable...</p>
-                <AppButton
-                  text="Buy now"
-                  bgColor="orangered"
-                  useBorder='8px'
-                  textColor='white'
-                
-                
-                
-                />
-            </div>
-
-            <div>
-                <img src="/heroimages/hero-image.jpeg" alt="hero-image" style={{width: "500px"}}/>
-            </div>
-       </section>
-
-        
-
-
-
-       <Footer/>
-    
+      <Nav />
+      <main className="landing-page">
+        <section className="landing-hero">
+          <div className="landing-copy">
+            <p className="landing-eyebrow">WELCOME TO SHOPSY</p>
+            <h1>Everyday finds.<br />A little more delightful.</h1>
+            <p className="landing-description">
+              Discover thoughtfully chosen products from our community of sellers.
+            </p>
+            <Link className="landing-cta" to="/product">Explore products</Link>
+          </div>
+          <div className="landing-image-wrap">
+            <img
+              className="landing-image"
+              src="/heroimages/hero-image.jpeg"
+              alt="A selection of products available at Shopsy"
+            />
+          </div>
+        </section>
+      </main>
+      <Footer />
     </>
-  )
-}
+  );
+};
 
-
-
-
-export default LandingPage
+export default LandingPage;
