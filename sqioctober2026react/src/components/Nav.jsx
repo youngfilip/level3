@@ -109,7 +109,7 @@ const navStyles = `
 .site-user-profile {
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 8px;
     color: #0f172a;
     font-weight: 600;
 }
@@ -161,9 +161,6 @@ const navStyles = `
         width: 100%;
     }
 
-    .site-user-profile > span {
-        display: none;
-    }
 }
 `;
 
@@ -225,7 +222,6 @@ const Nav = () => {
                         </form>
                         {user ? (
                             <div className="site-user-profile">
-                                <span>Welcome {user.firstname}</span>
                                 <img
                                     src={user.profile_image || "/default-profile.svg"}
                                     alt={`${user.firstname}'s profile`}
@@ -242,6 +238,7 @@ const Nav = () => {
                                         event.currentTarget.src = "/default-profile.svg";
                                     }}
                                 />
+                                <span>Hi, {user.firstname}...</span>
                                 <AppButton
                                     text="Logout"
                                     bgColor="#dc2626"

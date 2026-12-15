@@ -58,9 +58,17 @@ const CartPage = () => {
               ))}
             </section>
             <aside className="cart-summary" aria-label="Order summary">
-              <h2>Summary</h2>
+              <h2>Order Summary</h2>
               <div><span>Subtotal</span><strong>{formatPrice(subtotal)}</strong></div>
-              <div className="cart-total"><span>Total</span><strong>{formatPrice(subtotal)}</strong></div>
+              <button
+                className="cart-total-button"
+                type="button"
+                disabled
+                aria-label={`Total ${formatPrice(subtotal)}`}
+              >
+                <span>Total</span>
+                <strong>{formatPrice(subtotal)}</strong>
+              </button>
             </aside>
           </div>
         )}
