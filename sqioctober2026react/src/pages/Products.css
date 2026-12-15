@@ -122,3 +122,19 @@
     transform: none;
   }
 }
+
+.products-page .product-add-to-cart {
+  min-height: 42px;
+  border: 0;
+  border-radius: 5px;
+  background: #172554;
+  color: white;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.products-no-results {
+  padding: 28px 16px;
+  color: #64748b;
+  text-align: center;
+}
