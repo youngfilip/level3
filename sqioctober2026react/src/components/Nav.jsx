@@ -269,7 +269,7 @@ const navStyles = `
 
     .site-nav-links {
         display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: minmax(0, 1fr);
         gap: 8px;
         width: 100%;
         margin: 0;
@@ -283,11 +283,12 @@ const navStyles = `
 
     .site-nav-link {
         display: block;
+        width: 100%;
         min-height: 44px;
         padding: 12px 8px;
         border-radius: 6px;
         background: #f8fafc;
-        text-align: center;
+        text-align: left;
     }
 
     .site-nav-auth {
